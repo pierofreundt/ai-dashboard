@@ -9,7 +9,7 @@ export class AiService {
        PEGA TU API KEY DE GROQ AQUI
        Consiguela gratis en: https://console.groq.com
        ================================================ */
-    private apiKey = 'api';
+    private apiKey = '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';
     private apiUrl = 'https://api.groq.com/openai/v1/chat/completions';
 
     /* Signals — Estado reactivo de la IA.
